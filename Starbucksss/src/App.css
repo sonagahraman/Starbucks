@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'SoDoSans-B';
+  src: url('./assets/fonts/SoDoSans-Regular.woff') format('woff');
+}
+
+
+.menustyle {
+  font-family: 'SoDoSans-B', sans-serif;
+}
